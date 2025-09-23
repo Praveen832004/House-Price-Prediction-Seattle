@@ -1,4 +1,4 @@
-# "Optimized Machine Learning for Real Estate Valuation
+# Optimized Machine Learning for Real Estate Valuation
 A machine learning project to predict house prices in Seattle
 
 ## Advanced Regression for Seattle Real Estate Valuation
